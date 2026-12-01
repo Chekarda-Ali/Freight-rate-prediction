@@ -1,0 +1,13 @@
+subset,model,MAE,RMSE,MAPE%,MedAPE%,R2
+all,1_naive_equipment_rpm_x_dist,230.308,671.044,10.522,6.889,0.807
+clean,1_naive_equipment_rpm_x_dist,178.894,286.804,8.153,6.77,0.957
+all,2_ridge_log,163.544,651.299,6.983,4.346,0.818
+clean,2_ridge_log,111.252,201.008,4.616,4.285,0.979
+all,3_lgbm_l2_raw,176.899,658.939,7.624,4.475,0.814
+clean,3_lgbm_l2_raw,124.851,225.092,5.248,4.425,0.974
+all,4_lgbm_l2_trimmed,138.123,641.086,5.839,3.393,0.824
+clean,4_lgbm_l2_trimmed,85.579,171.975,3.447,3.365,0.985
+all,5_final_no_drift,137.237,640.548,5.834,3.399,0.824
+clean,5_final_no_drift,84.674,170.213,3.442,3.368,0.985
+all,6_final (trim+drift+ensemble),95.245,631.126,4.119,1.408,0.829
+clean,6_final (trim+drift+ensemble),42.054,143.846,1.645,1.383,0.989

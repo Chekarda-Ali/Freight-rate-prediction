@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+# assessment data is provided by Spotter - place it in data/ locally, do not publish it
+data/*.csv
